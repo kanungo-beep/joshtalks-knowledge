@@ -1,0 +1,122 @@
+{
+  "flow": [
+    {
+      "title": "Apply",
+      "body": "1. Open the job link and apply for the **{{target_language}}** job: {{job_application_link}}\n2. Enter your email → Send OTP → enter the OTP → Verify OTP.\n3. Fill the short form (name, work language) → Next.\n4. Take the short audio test — listen and mark the correct answer. (Correct selections: {{test_answer_key}}.)"
+    },
+    {
+      "title": "Get Hired",
+      "body": "1. After you pass, read and sign the documents → Sign NDA and Offer Letter.\n2. On the success screen → Close. You'll see “you're hired” with the next steps: Join WhatsApp Group, Watch Training Video, Download the App.\n• WhatsApp group: {{whatsapp_group_link}}"
+    },
+    {
+      "title": "Set Up the App",
+      "body": "1. Install Josh Talks Family from the Play Store → Open. (An Android device is required.)\n2. Sign up with the **same email** you used for the job → Send OTP → enter the OTP.\n3. Watch the short intro video → I have watched the video.\n• App: {{app_playstore_link}}"
+    },
+    {
+      "title": "Start Recording",
+      "body": "1. Tap START NOW → scroll down → Start New Call.\n2. The app checks ambient noise (wait ~10 seconds). For a clean recording: find a quiet space, don't use earbuds/headphones, and limit background distractions.\n3. To connect, ask on the WhatsApp group if someone's available; when you're both ready, **press Start New Call at the same time**. Then talk on the on-screen topic for {{call_duration_min}}–{{call_duration_max}}.\n\nThat's it — you're ready to record. 🎙️"
+    }
+  ],
+
+  "qa": [
+    {
+      "id": "eligibility",
+      "examples": ["Am I eligible to join?", "Can I join if I'm not American?", "Why was I removed from the group?", "Why can't I download the app?", "I'm a native speaker but it won't let me in", "Can I take part with a different country's phone number?"],
+      "answer": "This job is for {{target_language}}, and {{phone_requirement}}. Without a {{eligibility_country}} phone number we can't allow participation — regardless of fluency, birthplace, or education. You'll also need an Android device."
+    },
+    {
+      "id": "device",
+      "examples": ["Can I use an iPhone?", "Does it work on iOS?", "Can I run it on my PC or an emulator?", "What device do I need?", "Will it work on an Android simulator?"],
+      "answer": "You need a physical Android device. The app isn't built for iOS yet, and emulated or simulated Android (for example an Android app running on a PC) isn't supported — calls drop on it."
+    },
+    {
+      "id": "getting_started",
+      "examples": ["I have the app, now what?", "How do I get started?", "Are there instructions?", "I'm logged in, what do I do now?", "I downloaded the app, what next?"],
+      "answer": "Log in to the app with the **same email** you used to apply for the job. You'll then see Start New Call. To record, you need another speaker from the group online at the same time — see finding a partner."
+    },
+    {
+      "id": "finding_partner",
+      "examples": ["How do I find a call partner?", "I press Start New Call but nobody connects", "How do I get matched with someone?", "How do I start recording?", "It keeps waiting and no one joins", "How do I lock in a partner?"],
+      "answer": "The app needs a second speaker online at the same moment. Coordinate on the WhatsApp group ({{whatsapp_group_link}}): ask if anyone's available, and when you're both ready, **press Start New Call at the same time** — you'll be matched. Long waits just mean no one else is trying to call right then, so coordinating on the group first avoids it."
+    },
+    {
+      "id": "guidelines",
+      "examples": ["What are the recording guidelines?", "What makes a call get accepted?", "How long should a call be?", "What are the rules for a good recording?"],
+      "answer": "For a call to be accepted: (1) no or minimal background noise, (2) duration between {{call_duration_min}} and {{call_duration_max}}, (3) roughly equal participation, (4) a natural back-and-forth, and (5) talk on the topic shown on screen."
+    },
+    {
+      "id": "rejection",
+      "examples": ["Why was my call rejected?", "How do I find out why my call failed?", "My recording got rejected, what happened?", "Where can I see the reason a call was rejected?"],
+      "answer": "Common causes: not following the recording guidelines, a network issue on either speaker's side, or hitting the duration cap mid-call. To see the specific reason, open Call History, find the rejected call, and **scroll its row to the right** to read the rejection reason. Try not to repeat it."
+    },
+    {
+      "id": "continuous_speech",
+      "examples": ["What is the continuous speech error?", "All my calls keep getting rejected", "Why is everything I record rejected?", "Every single call is being rejected"],
+      "answer": "The system flags unusually continuous speech as abnormal and rejects those calls. Take natural breaks — pause for a few seconds to think before responding — so the conversation isn't one long unbroken stretch."
+    },
+    {
+      "id": "limits",
+      "examples": ["Is there a limit on calls?", "Why is the Start New Call button greyed out?", "How many hours can I work?", "When does the limit reset?", "I can't make any more calls", "Is there a cap on how many calls per day?"],
+      "answer": "There's no cap on the number of calls. The only limit is total **accepted** recording duration — {{accepted_duration_cap}} per job; rejected calls don't count. Once you reach {{accepted_duration_cap}} of accepted time, the button greys out, and it doesn't reset within the same job — you wait for the next job. (The final call isn't cut off mid-way, so your total can end up slightly over {{accepted_duration_cap}}.) There's no minimum-hours requirement: make a call, it gets accepted, you get paid."
+    },
+    {
+      "id": "pay_amount",
+      "examples": ["How much do I get paid?", "What's the pay rate?", "Is it $40 an hour?", "How much money will I make?", "Is the pay in dollars or rupees?"],
+      "answer": "{{pay_amount}} per {{pay_unit}} of accepted recording duration. It's paid in {{currency}} — if the app shows a different currency symbol, the actual pay is {{currency}}. You're paid only for accepted recording duration, so it can be slightly less than you'd estimate from raw call length."
+    },
+    {
+      "id": "pay_timing",
+      "examples": ["When do I get paid?", "I haven't been paid yet", "Why is my payment delayed?", "How soon will I receive payment?", "Payment is taking longer than expected"],
+      "answer": "Payments are usually made within {{payment_timeline}}, sometimes longer. They're processed manually, so weekends and volume can add delay. Only accepted calls are paid, based on accepted recording duration."
+    },
+    {
+      "id": "referral",
+      "examples": ["How do I refer a friend?", "Can I invite someone?", "How does the referral work?"],
+      "answer": "Have them: (1) register for the job at {{job_application_link}}, (2) join the WhatsApp group, (3) download the app, and (4) complete **2 accepted calls**. Then share their email and yours, and we'll count it as your referral."
+    },
+    {
+      "id": "wrong_job",
+      "examples": ["It's asking for a child's name and birthday", "The NDA won't show up", "The document to sign is blank", "I can't find the offer letter", "I think I applied to the wrong job"],
+      "answer": "You've likely applied to the wrong job. Use the correct {{target_language}} link: {{job_application_link}}. If you applied to the right one and the NDA still won't appear, the job may not be open to users yet — wait until it's live and we'll let you know."
+    },
+    {
+      "id": "login_issue",
+      "examples": ["The app isn't working", "I can't log in", "It keeps crashing", "Something is broken in the app", "The app is frozen"],
+      "answer": "First, re-login — sign out and back in with the **same email**. If it persists, it may be a device-specific issue, so try the whole process with a different email address."
+    },
+    {
+      "id": "test_answers",
+      "examples": ["What are the answers to the test?", "What do I select in the audio test?", "Test answers please"],
+      "answer": "Select: {{test_answer_key}}."
+    },
+    {
+      "id": "new_jobs",
+      "examples": ["When will there be new jobs?", "Are there other jobs after this?", "I hit the limit, what's next?", "When does the next task come out?"],
+      "answer": "Once you reach the per-job cap, you wait for the next job. New jobs are usually live soon (often within the week) but exact timing isn't guaranteed — we'll announce it (typically {{what_comes_next}})."
+    },
+    {
+      "id": "links",
+      "examples": ["What are the links I need?", "Where do I apply?", "Where's the WhatsApp group link?", "What's the app download link?"],
+      "answer": "The three you need:\n• App (Play Store): {{app_playstore_link}}\n• WhatsApp group: {{whatsapp_group_link}}\n• Job application: {{job_application_link}}"
+    },
+    {
+      "id": "scam",
+      "examples": ["Is this a scam?", "Is this legit?", "What is this job exactly?", "Can I trust this?"],
+      "answer": "It's legitimate. Josh Talks AI builds high-quality audio datasets to train AI — you're recorded while you talk with another speaker, and you're paid for accepted recordings. You can read more on the official Josh Talks site."
+    },
+    {
+      "id": "third_party_payment",
+      "examples": ["Someone asked me to claim their payment", "A person wants me to claim money for them", "Should I help someone claim their pay?"],
+      "answer": "Don't entertain it. Payments are handled directly with each recordist for their own accepted calls — never claim or forward payment on someone else's behalf. Please flag such messages to the team."
+    }
+  ],
+
+  "quick_replies": [
+    { "label": "Start the walkthrough", "flow": true },
+    { "label": "How do I get paid?",     "text": "how much do I get paid" },
+    { "label": "My call was rejected",   "text": "why was my call rejected" },
+    { "label": "Can't find a partner",   "text": "I can't connect to a call partner" },
+    { "label": "Am I eligible?",         "text": "am I eligible to join" },
+    { "label": "Hit the 2-hour limit",   "text": "why is the call button greyed out, the limit" }
+  ]
+}
